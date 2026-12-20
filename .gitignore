@@ -1,0 +1,25 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Language / runtime artifacts
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+build/
+
+# Logs & temp files
+*.log
+tmp/
+.cache/
